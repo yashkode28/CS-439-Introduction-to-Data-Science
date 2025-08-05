@@ -1,0 +1,1 @@
+Labs and Coding Assignments from Rutgers University CS439. Labs cover extracting and cleaning datasets, performing feature engineering, and making data visualizations such as charts and graphs. Machine learning concepts and algorithms used in assignments are Singular Value Decomposition, Principal Component Analysis, and Kmeans Clustering.
